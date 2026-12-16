@@ -1,0 +1,1 @@
+importScripts('data.js','engine.js');onmessage=e=>{try{let a=e.data;postMessage({route:plan(a.seed,a.last,a.b,a.weights,a.width,a.enabled,(n,t)=>postMessage({progress:[n,t]}))})}catch(e){postMessage({error:String(e)})}}
